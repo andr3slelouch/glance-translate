@@ -1,4 +1,4 @@
-# Translate Selected Text
+# Glance Translate
 
 A GNOME Shell extension that translates whatever text you have selected, straight from the top panel.
 
@@ -35,24 +35,24 @@ GNOME Shell 46, 47, 48, 49, 50 or 51.
 ### From source
 
 ```bash
-git clone https://github.com/andr3slelouch/TranslateSelectedTextExtension.git
-cd TranslateSelectedTextExtension
+git clone https://github.com/andr3slelouch/glance-translate.git
+cd glance-translate
 make install
 ```
 
 Then log out and back in (GNOME Shell on Wayland only loads new extension code at login) and run:
 
 ```bash
-gnome-extensions enable translate-selected-text@andr3slelouch.github.com
+gnome-extensions enable glance-translate@andr3slelouch.github.com
 ```
 
 ### From a release zip
 
-Download `translate-selected-text@andr3slelouch.github.com.shell-extension.zip` from the
-[Releases](https://github.com/andr3slelouch/TranslateSelectedTextExtension/releases) page, then:
+Download `glance-translate@andr3slelouch.github.com.shell-extension.zip` from the
+[Releases](https://github.com/andr3slelouch/glance-translate/releases) page, then:
 
 ```bash
-gnome-extensions install --force translate-selected-text@andr3slelouch.github.com.shell-extension.zip
+gnome-extensions install --force glance-translate@andr3slelouch.github.com.shell-extension.zip
 ```
 
 Log out and back in, then enable it as shown above.

@@ -65,7 +65,7 @@ class ChoiceItem extends PopupMenu.PopupBaseMenuItem {
 const TranslateIndicator = GObject.registerClass(
 class TranslateIndicator extends PanelMenu.Button {
     _init(extension) {
-        super._init(0.5, 'Translate Selected Text');
+        super._init(0.5, 'Glance Translate');
 
         this._extension = extension;
         this._settings = extension.getSettings();
@@ -305,7 +305,7 @@ class TranslateIndicator extends PanelMenu.Button {
                         resolve(new TextDecoder().decode(bytes.get_data() ?? new Uint8Array()).trim());
                     } catch (e) {
                         if (!e.matches?.(Gio.IOErrorEnum, Gio.IOErrorEnum.CANCELLED))
-                            console.warn(`[translate-selected-text] Could not read selection: ${e.message}`);
+                            console.warn(`[glance-translate] Could not read selection: ${e.message}`);
                         resolve('');
                     }
                 });
@@ -458,7 +458,7 @@ class TranslateIndicator extends PanelMenu.Button {
     }
 });
 
-export default class TranslateSelectedTextExtension extends Extension {
+export default class GlanceTranslateExtension extends Extension {
     enable() {
         this._indicator = new TranslateIndicator(this);
         Main.panel.addToStatusArea(this.uuid, this._indicator);

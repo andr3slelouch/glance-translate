@@ -39,7 +39,7 @@ export class Translator {
         this._settings = settings;
         this._session = new Soup.Session({
             timeout: 120,
-            user_agent: 'Mozilla/5.0 (X11; Linux x86_64) GNOME-Shell-Translate-Extension',
+            user_agent: 'Mozilla/5.0 (X11; Linux x86_64) GNOME-Shell-Glance-Translate',
         });
         this._decoder = new TextDecoder();
         this._encoder = new TextEncoder();

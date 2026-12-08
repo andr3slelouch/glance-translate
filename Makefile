@@ -3,7 +3,7 @@
 UUID := $(shell python3 -c 'import json;print(json.load(open("metadata.json"))["uuid"])')
 VERSION := $(shell python3 -c 'import json;print(json.load(open("metadata.json")).get("version-name","dev"))')
 SOURCES := metadata.json extension.js prefs.js translator.js languages.js stylesheet.css LICENSE
-SCHEMA := schemas/org.gnome.shell.extensions.translate-selected-text.gschema.xml
+SCHEMA := schemas/org.gnome.shell.extensions.glance-translate.gschema.xml
 ZIP := build/$(UUID).shell-extension.zip
 
 .PHONY: all check pack install uninstall clean

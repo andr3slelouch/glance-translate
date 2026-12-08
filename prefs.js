@@ -270,7 +270,7 @@ function engineGroup(settings, translator) {
     return group;
 }
 
-export default class TranslateSelectedTextPreferences extends ExtensionPreferences {
+export default class GlanceTranslatePreferences extends ExtensionPreferences {
     fillPreferencesWindow(window) {
         const settings = this.getSettings();
         window.set_default_size(560, 720);
