@@ -2,6 +2,8 @@
 
 A GNOME Shell extension that translates whatever text you have selected, straight from the top panel.
 
+![Select text, click the panel icon, and read the translation](docs/screenshot.png)
+
 1. Select text in any app.
 2. Click the dictionary icon in the top panel.
 3. Read the translation, copy it with one click, or change the languages right there.
