@@ -1,0 +1,14 @@
+# Build output
+build/
+*.shell-extension.zip
+*.zip
+
+# Compiled schemas (GNOME compiles them on install)
+schemas/gschemas.compiled
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store

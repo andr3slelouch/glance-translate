@@ -1,0 +1,9 @@
+{
+  "uuid": "translate-selected-text@andr3slelouch.github.com",
+  "name": "Translate Selected Text",
+  "description": "Translate any selected text from the top panel.\n\nSelect text in any app, click the panel icon, and the translation appears instantly. Copy it with one click, swap languages, or change the source and target language right from the menu.\n\nEngines: Google Translate (online), or fully local with Ollama (AI models such as TranslateGemma) or a self-hosted LibreTranslate server.\n\nPrivacy: with the Google engine, the selected text is sent to translate.googleapis.com. With a local engine it never leaves your computer.",
+  "shell-version": ["46", "47", "48", "49", "50", "51"],
+  "settings-schema": "org.gnome.shell.extensions.translate-selected-text",
+  "url": "https://github.com/andr3slelouch/TranslateSelectedTextExtension",
+  "version-name": "1.0.0"
+}

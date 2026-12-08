@@ -1,0 +1,53 @@
+/* SPDX-License-Identifier: GPL-2.0-or-later */
+
+.tst-menu {
+  min-width: 360px;
+}
+
+/* The text area is a passive menu item: no hover highlight. */
+.tst-text-item,
+.tst-text-item:hover,
+.tst-text-item:active {
+  background-color: transparent;
+}
+
+.tst-scroll {
+  max-height: 320px;
+  width: 380px;
+}
+
+.tst-text-box {
+  spacing: 4px;
+  padding: 2px 4px;
+}
+
+/* Small language headings ("English", "Spanish (detected)"). */
+.tst-caption {
+  font-size: 0.8em;
+  font-weight: bold;
+  margin-top: 6px;
+  opacity: 0.85;
+}
+
+/* Font size, family and color of .tst-source / .tst-translation come from the settings. */
+
+.tst-translation.tst-error {
+  color: #ff7b7b;
+}
+
+.tst-actions {
+  spacing: 6px;
+}
+
+.tst-button {
+  padding: 6px 8px;
+  border-radius: 8px;
+}
+
+.tst-button:insensitive {
+  opacity: 0.5;
+}
+
+.tst-button-box {
+  spacing: 6px;
+}

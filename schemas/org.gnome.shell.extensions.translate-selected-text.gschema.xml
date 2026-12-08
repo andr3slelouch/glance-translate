@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.translate-selected-text"
+          path="/org/gnome/shell/extensions/translate-selected-text/">
+    <key name="engine" type="s">
+      <choices>
+        <choice value="google"/>
+        <choice value="ollama"/>
+        <choice value="libretranslate"/>
+      </choices>
+      <default>'google'</default>
+      <summary>Translation engine</summary>
+    </key>
+    <key name="ollama-url" type="s">
+      <default>'http://localhost:11434'</default>
+      <summary>Ollama server URL</summary>
+    </key>
+    <key name="ollama-model" type="s">
+      <default>'translategemma:4b'</default>
+      <summary>Ollama model</summary>
+    </key>
+    <key name="ollama-keep-alive" type="i">
+      <range min="0" max="1440"/>
+      <default>30</default>
+      <summary>Keep model loaded (minutes)</summary>
+      <description>How long Ollama keeps the model in memory after a translation, so the next one starts instantly.</description>
+    </key>
+    <key name="libretranslate-url" type="s">
+      <default>'http://localhost:5000'</default>
+      <summary>LibreTranslate server URL</summary>
+    </key>
+    <key name="libretranslate-api-key" type="s">
+      <default>''</default>
+      <summary>LibreTranslate API key</summary>
+      <description>Only needed if your server requires one.</description>
+    </key>
+    <key name="source-lang" type="s">
+      <default>'auto'</default>
+      <summary>Source language</summary>
+      <description>Language code of the text to translate, or 'auto' to detect it.</description>
+    </key>
+    <key name="target-lang" type="s">
+      <default>'es'</default>
+      <summary>Target language</summary>
+      <description>Language code to translate into.</description>
+    </key>
+    <key name="fallback-to-clipboard" type="b">
+      <default>true</default>
+      <summary>Use clipboard when nothing is selected</summary>
+      <description>If no text is selected (primary selection empty), translate the clipboard contents instead.</description>
+    </key>
+    <key name="translation-font-size" type="i">
+      <range min="8" max="36"/>
+      <default>13</default>
+      <summary>Translation font size (pt)</summary>
+    </key>
+    <key name="source-font-size" type="i">
+      <range min="8" max="36"/>
+      <default>11</default>
+      <summary>Original text font size (pt)</summary>
+    </key>
+    <key name="font-family" type="s">
+      <default>''</default>
+      <summary>Font family</summary>
+      <description>Font family for the text; empty uses the system font.</description>
+    </key>
+    <key name="translation-bold" type="b">
+      <default>false</default>
+      <summary>Bold translation</summary>
+    </key>
+    <key name="use-custom-colors" type="b">
+      <default>false</default>
+      <summary>Use custom text colors</summary>
+      <description>If false, text uses the shell theme's normal (full-contrast) text color.</description>
+    </key>
+    <key name="translation-color" type="s">
+      <default>'rgb(255,255,255)'</default>
+      <summary>Translation text color</summary>
+    </key>
+    <key name="source-color" type="s">
+      <default>'rgb(222,221,218)'</default>
+      <summary>Original text color</summary>
+    </key>
+  </schema>
+</schemalist>
